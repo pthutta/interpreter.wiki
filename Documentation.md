@@ -69,4 +69,4 @@ An operator is a symbol that tells the interpreter to perform specific mathemati
 Defined function can be called by writing it's name and passing required number of arguments by following manner: <br>
 > `Identifier( args... )`
 
-#TODO
+# TODO
